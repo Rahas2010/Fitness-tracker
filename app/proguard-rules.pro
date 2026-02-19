@@ -1,0 +1,3 @@
+-keep class com.rahas.healthtracker.** { *; }
+-keep class androidx.compose.** { *; }
+-keep class com.google.android.gms.** { *; }
